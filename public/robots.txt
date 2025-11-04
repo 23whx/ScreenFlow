@@ -1,0 +1,13 @@
+# robots.txt for ScreenFlow
+User-agent: *
+Allow: /
+
+# Disallow private or admin areas (if any in future)
+# Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://screenflow.oumashu.top/sitemap.xml
+
+# Crawl-delay for polite crawlers
+Crawl-delay: 1
+

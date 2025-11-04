@@ -1,0 +1,22 @@
+{
+  "app_title": "ScreenFlow",
+  "start": "Start Recording",
+  "stop": "Stop",
+  "pause": "Pause",
+  "resume": "Resume",
+  "paused": "Paused",
+  "mic": "Microphone",
+  "system_audio": "System Audio",
+  "duration_limit": "Duration Limit",
+  "minutes": "min",
+  "theme": "Theme",
+  "language": "Language",
+  "light": "Light",
+  "dark": "Dark",
+  "recording": "Recording",
+  "pick_source_hint": "Pick a tab, window, or screen in the browser prompt.",
+  "privacy_note": "All processing happens locally in your browser. Nothing is uploaded.",
+  "timer_hint": "0 = no limit"
+}
+
+

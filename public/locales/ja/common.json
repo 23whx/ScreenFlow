@@ -1,0 +1,22 @@
+{
+  "app_title": "ScreenFlow",
+  "start": "録画開始",
+  "stop": "停止",
+  "pause": "一時停止",
+  "resume": "再開",
+  "paused": "一時停止中",
+  "mic": "マイク",
+  "system_audio": "システム音声",
+  "duration_limit": "録画時間",
+  "minutes": "分",
+  "theme": "テーマ",
+  "language": "言語",
+  "light": "ライト",
+  "dark": "ダーク",
+  "recording": "録画中",
+  "pick_source_hint": "ブラウザのプロンプトでタブ/ウィンドウ/画面を選択してください。",
+  "privacy_note": "処理はすべてローカルで行われます。アップロードはありません。",
+  "timer_hint": "0 = 制限なし"
+}
+
+

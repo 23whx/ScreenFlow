@@ -1,0 +1,22 @@
+{
+  "app_title": "ScreenFlow",
+  "start": "开始录制",
+  "stop": "停止",
+  "pause": "暂停",
+  "resume": "继续",
+  "paused": "已暂停",
+  "mic": "麦克风",
+  "system_audio": "系统音频",
+  "duration_limit": "时长限制",
+  "minutes": "分钟",
+  "theme": "主题",
+  "language": "语言",
+  "light": "明亮",
+  "dark": "黑暗",
+  "recording": "录制中",
+  "pick_source_hint": "在浏览器弹窗中选择标签页、窗口或屏幕。",
+  "privacy_note": "所有处理均在浏览器本地完成，不会上传数据。",
+  "timer_hint": "0 为默认不限制"
+}
+
+
